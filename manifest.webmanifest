@@ -1,0 +1,22 @@
+{
+  "name": "Brmcheck",
+  "short_name": "Brmcheck",
+  "description": "업무기능분류(BRM) 단위과제 대장을 여덟 신호로 판정해 빈 자리를 행 번호로 짚습니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1eef3",
+  "theme_color": "#3d2f52",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
